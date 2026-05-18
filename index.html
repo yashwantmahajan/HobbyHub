@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HobbyHub – Discover, Learn & Master Your Passion</title>
+  <meta name="description" content="HobbyHub is the premier destination for lifelong learners to discover and master new skills through expertly curated hobby classes in painting, pottery, digital art, culinary arts, and more." />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" role="banner">
+    <div class="container nav-inner">
+      <a href="#" class="logo" aria-label="HobbyHub Home">
+        <span class="logo-icon">🎨</span>
+        <span class="logo-text">HobbyHub</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#explore">Explore</a>
+        <a href="#categories">Categories</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#dashboard">Dashboard</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">Log In</a>
+        <a href="#" class="btn btn-primary">Start Learning</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="badge-pill">✨ 500+ Classes Live Now</div>
+        <h1 id="hero-heading">Learn What You <span class="highlight">Love</span></h1>
+        <p class="hero-sub">Discover expertly curated hobby classes taught by passionate instructors. From painting to pottery, digital art to culinary crafts — your next obsession starts here.</p>
+        <div class="hero-cta">
+          <a href="#explore" class="btn btn-primary btn-lg">Explore Classes</a>
+          <a href="#" class="btn btn-outline btn-lg">Watch a Preview</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">12K+</span><span class="stat-label">Students</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Classes</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/hero_banner.png" alt="Diverse learners engaging in creative hobbies" class="hero-img" />
+        <div class="float-card card-1">
+          <span class="fc-icon">🔥</span>
+          <div><strong>Trending</strong><br><small>Watercolor Basics</small></div>
+        </div>
+        <div class="float-card card-2">
+          <span class="fc-icon">⭐</span>
+          <div><strong>4.9 / 5</strong><br><small>Avg. Rating</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="categories" id="categories" aria-labelledby="cat-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="cat-heading">Browse by Category</h2>
+        <p>Find the perfect class for your passion</p>
+      </div>
+      <div class="cat-grid">
+        <button class="cat-chip active" data-filter="all">All Classes</button>
+        <button class="cat-chip" data-filter="painting">🖌️ Painting</button>
+        <button class="cat-chip" data-filter="pottery">🏺 Pottery</button>
+        <button class="cat-chip" data-filter="digital">💻 Digital Art</button>
+        <button class="cat-chip" data-filter="culinary">🍳 Culinary</button>
+        <button class="cat-chip" data-filter="photography">📷 Photography</button>
+        <button class="cat-chip" data-filter="music">🎸 Music</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FILTER BAR ===== -->
+  <section class="filter-bar" aria-label="Filter options">
+    <div class="container filter-inner">
+      <div class="filter-group">
+        <label for="filter-skill">Skill Level</label>
+        <select id="filter-skill" class="filter-select">
+          <option value="">Any Level</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-price">Price Range</label>
+        <select id="filter-price" class="filter-select">
+          <option value="">Any Price</option>
+          <option>Free</option>
+          <option>Under $20</option>
+          <option>$20 – $50</option>
+          <option>$50+</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-duration">Duration</label>
+        <select id="filter-duration" class="filter-select">
+          <option value="">Any Length</option>
+          <option>Under 1 hr</option>
+          <option>1–3 hrs</option>
+          <option>3–10 hrs</option>
+          <option>10+ hrs</option>
+        </select>
+      </div>
+      <button class="btn btn-primary btn-sm" id="apply-filters">Apply Filters</button>
+      <button class="btn btn-ghost btn-sm" id="reset-filters">Reset</button>
+    </div>
+  </section>
+
+  <!-- ===== CLASS CARDS ===== -->
+  <section class="explore" id="explore" aria-labelledby="explore-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="explore-heading">Trending Workshops</h2>
+        <a href="#" class="link-all">View all →</a>
+      </div>
+      <div class="cards-grid" id="cards-grid">
+
+        <article class="class-card" data-category="painting" tabindex="0" aria-label="Watercolor Landscapes for Beginners class card">
+          <div class="card-img-wrap">
+            <img src="images/painting_class.png" alt="Watercolor painting class" loading="lazy" />
+            <span class="badge-level beginner">Beginner</span>
+            <button class="wishlist-btn" aria-label="Save Watercolor Landscapes">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="cat-tag">🖌️ Painting</span><span class="duration">⏱ 4 hrs</span></div>
+            <h3 class="card-title">Watercolor Landscapes for Beginners</h3>
+            <div class="card-instructor">
+              <img src="images/instructor.png" alt="Instructor Sarah Lee" class="avatar-xs" />
+              <span>Sarah Lee</span>
+            </div>
+            <div class="card-footer">
+              <div class="rating">⭐ 4.9 <small>(312)</small></div>
+              <div class="price">$19.99</div>
+            </div>
+            <a href="#class-detail" class="btn btn-primary btn-full">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="pottery" tabindex="0" aria-label="Hand-Built Pottery Essentials class card">
+          <div class="card-img-wrap">
+            <img src="images/pottery_class.png" alt="Pottery class" loading="lazy" />
+            <span class="badge-level intermediate">Intermediate</span>
+            <button class="wishlist-btn" aria-label="Save Hand-Built Pottery">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="cat-tag">🏺 Pottery</span><span class="duration">⏱ 6 hrs</span></div>
+            <h3 class="card-title">Hand-Built Pottery Essentials</h3>
+            <div class="card-instructor">
+              <img src="images/instructor.png" alt="Instructor Marco Chen" class="avatar-xs" />
+              <span>Marco Chen</span>
+            </div>
+            <div class="card-footer">
+              <div class="rating">⭐ 4.8 <small>(218)</small></div>
+              <div class="price">$34.99</div>
+            </div>
+            <a href="#class-detail" class="btn btn-primary btn-full">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="digital" tabindex="0" aria-label="Digital Illustration Masterclass card">
+          <div class="card-img-wrap">
+            <img src="images/digital_art_class.png" alt="Digital art class" loading="lazy" />
+            <span class="badge-level advanced">Advanced</span>
+            <button class="wishlist-btn" aria-label="Save Digital Illustration">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="cat-tag">💻 Digital Art</span><span class="duration">⏱ 10 hrs</span></div>
+            <h3 class="card-title">Digital Illustration Masterclass</h3>
+            <div class="card-instructor">
+              <img src="images/instructor.png" alt="Instructor Priya Nair" class="avatar-xs" />
+              <span>Priya Nair</span>
+            </div>
+            <div class="card-footer">
+              <div class="rating">⭐ 4.9 <small>(540)</small></div>
+              <div class="price">$49.99</div>
+            </div>
+            <a href="#class-detail" class="btn btn-primary btn-full">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="culinary" tabindex="0" aria-label="Farm-to-Table Cooking class card">
+          <div class="card-img-wrap">
+            <img src="images/culinary_class.png" alt="Culinary class" loading="lazy" />
+            <span class="badge-level beginner">Beginner</span>
+            <button class="wishlist-btn" aria-label="Save Culinary class">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="cat-tag">🍳 Culinary</span><span class="duration">⏱ 3 hrs</span></div>
+            <h3 class="card-title">Farm-to-Table Cooking Essentials</h3>
+            <div class="card-instructor">
+              <img src="images/instructor.png" alt="Instructor Julia Park" class="avatar-xs" />
+              <span>Julia Park</span>
+            </div>
+            <div class="card-footer">
+              <div class="rating">⭐ 4.7 <small>(185)</small></div>
+              <div class="price">$24.99</div>
+            </div>
+            <a href="#class-detail" class="btn btn-primary btn-full">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="photography" tabindex="0" aria-label="Golden Hour Photography class card">
+          <div class="card-img-wrap">
+            <img src="images/photography_class.png" alt="Photography class" loading="lazy" />
+            <span class="badge-level intermediate">Intermediate</span>
+            <button class="wishlist-btn" aria-label="Save Photography class">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="cat-tag">📷 Photography</span><span class="duration">⏱ 5 hrs</span></div>
+            <h3 class="card-title">Golden Hour Photography Secrets</h3>
+            <div class="card-instructor">
+              <img src="images/instructor.png" alt="Instructor Alex Ray" class="avatar-xs" />
+              <span>Alex Ray</span>
+            </div>
+            <div class="card-footer">
+              <div class="rating">⭐ 4.8 <small>(267)</small></div>
+              <div class="price">$29.99</div>
+            </div>
+            <a href="#class-detail" class="btn btn-primary btn-full">Enroll Now</a>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="music" tabindex="0" aria-label="Acoustic Guitar for Beginners class card">
+          <div class="card-img-wrap">
+            <img src="images/music_class.png" alt="Music class" loading="lazy" />
+            <span class="badge-level beginner">Beginner</span>
+            <button class="wishlist-btn" aria-label="Save Music class">♡</button>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="cat-tag">🎸 Music</span><span class="duration">⏱ 8 hrs</span></div>
+            <h3 class="card-title">Acoustic Guitar for Beginners</h3>
+            <div class="card-instructor">
+              <img src="images/instructor.png" alt="Instructor Tom Walsh" class="avatar-xs" />
+              <span>Tom Walsh</span>
+            </div>
+            <div class="card-footer">
+              <div class="rating">⭐ 4.9 <small>(401)</small></div>
+              <div class="price">$39.99</div>
+            </div>
+            <a href="#class-detail" class="btn btn-primary btn-full">Enroll Now</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLASS DETAIL ===== -->
+  <section class="class-detail" id="class-detail" aria-labelledby="detail-heading">
+    <div class="container">
+      <div class="detail-grid">
+        <div class="detail-main">
+          <div class="detail-breadcrumb"><a href="#explore">← Back to Classes</a></div>
+          <span class="badge-level beginner" style="margin-bottom:12px;display:inline-block">Beginner</span>
+          <h2 id="detail-heading">Watercolor Landscapes for Beginners</h2>
+          <p class="detail-desc">Master the essential techniques of watercolor painting through 12 structured lessons. Learn color theory, wet-on-wet blending, and composition skills that let you capture stunning natural landscapes with confidence.</p>
+          <div class="detail-meta-row">
+            <span>⭐ 4.9 (312 reviews)</span>
+            <span>⏱ 4 hours</span>
+            <span>📚 12 lessons</span>
+            <span>🏆 Certificate included</span>
+          </div>
+          <!-- Curriculum -->
+          <div class="curriculum">
+            <h3>Course Curriculum</h3>
+            <div class="module" id="mod1">
+              <button class="module-toggle" aria-expanded="true" aria-controls="mod1-body">
+                <span>Module 1: Introduction to Watercolor</span><span class="chevron">▾</span>
+              </button>
+              <div class="module-body" id="mod1-body">
+                <div class="lesson completed"><span>✅</span> Understanding your materials</div>
+                <div class="lesson completed"><span>✅</span> Color theory fundamentals</div>
+                <div class="lesson"><span>▶</span> Your first wash</div>
+              </div>
+            </div>
+            <div class="module" id="mod2">
+              <button class="module-toggle" aria-expanded="false" aria-controls="mod2-body">
+                <span>Module 2: Landscapes & Light</span><span class="chevron">▾</span>
+              </button>
+              <div class="module-body hidden" id="mod2-body">
+                <div class="lesson"><span>▶</span> Skies and clouds</div>
+                <div class="lesson"><span>▶</span> Foreground detail</div>
+                <div class="lesson"><span>▶</span> Final project</div>
+              </div>
+            </div>
+          </div>
+          <!-- Reviews -->
+          <div class="reviews">
+            <h3>Student Reviews</h3>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="reviewer-avatar">J</div>
+                <div><strong>Jamie T.</strong><br><small>3 weeks ago</small></div>
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+              </div>
+              <p>"Absolutely loved this course. Sarah's teaching style is so approachable and the projects are genuinely fun. I painted my first landscape within week 2!"</p>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="reviewer-avatar" style="background:#7c529c">R</div>
+                <div><strong>Riya M.</strong><br><small>1 month ago</small></div>
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+              </div>
+              <p>"Best beginner course I've found online. The video quality is great, the pacing is perfect and the downloadable resources are super helpful."</p>
+            </div>
+          </div>
+        </div>
+        <!-- Sidebar -->
+        <aside class="detail-sidebar">
+          <div class="sidebar-card">
+            <img src="images/painting_class.png" alt="Class preview" class="sidebar-thumb" />
+            <div class="sidebar-price">$19.99</div>
+            <a href="#" class="btn btn-primary btn-full btn-lg" id="enroll-btn">Enroll Now</a>
+            <a href="#" class="btn btn-outline btn-full">Watch Free Preview</a>
+            <ul class="sidebar-includes">
+              <li>✅ Full lifetime access</li>
+              <li>✅ 12 HD video lessons</li>
+              <li>✅ Downloadable resources</li>
+              <li>✅ Certificate of completion</li>
+              <li>✅ Community Q&A access</li>
+            </ul>
+            <div class="guarantee">🔒 30-Day Money-Back Guarantee</div>
+          </div>
+          <!-- Instructor -->
+          <div class="instructor-card">
+            <img src="images/instructor.png" alt="Instructor Sarah Lee" class="instructor-photo" />
+            <div>
+              <strong>Sarah Lee</strong>
+              <p class="instructor-bio">Professional watercolor artist with 15+ years of experience. Sarah has exhibited in galleries across 12 countries and taught over 5,000 students worldwide.</p>
+              <div class="instructor-stats">
+                <span>⭐ 4.9</span>
+                <span>👩‍🎓 5K+ students</span>
+                <span>📚 8 courses</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DASHBOARD ===== -->
+  <section class="dashboard" id="dashboard" aria-labelledby="dash-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="dash-heading">My Learning Dashboard</h2>
+        <p>Track your progress and continue where you left off</p>
+      </div>
+      <div class="dash-grid">
+        <!-- Stats -->
+        <div class="dash-stats">
+          <div class="stat-card"><div class="stat-icon">🔥</div><div class="stat-value">14</div><div class="stat-name">Day Streak</div></div>
+          <div class="stat-card"><div class="stat-icon">📚</div><div class="stat-value">3</div><div class="stat-name">Active Classes</div></div>
+          <div class="stat-card"><div class="stat-icon">✅</div><div class="stat-value">28</div><div class="stat-name">Lessons Done</div></div>
+          <div class="stat-card"><div class="stat-icon">🏆</div><div class="stat-value">2</div><div class="stat-name">Certificates</div></div>
+        </div>
+        <!-- My Classes -->
+        <div class="my-classes">
+          <h3>My Classes</h3>
+          <div class="progress-item">
+            <img src="images/painting_class.png" alt="Watercolor class" class="prog-thumb" />
+            <div class="prog-info">
+              <strong>Watercolor Landscapes</strong>
+              <div class="progress-bar-wrap"><div class="progress-bar" style="width:65%"></div></div>
+              <small>65% complete · 5 lessons left</small>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm">Continue</a>
+          </div>
+          <div class="progress-item">
+            <img src="images/music_class.png" alt="Guitar class" class="prog-thumb" />
+            <div class="prog-info">
+              <strong>Acoustic Guitar Basics</strong>
+              <div class="progress-bar-wrap"><div class="progress-bar" style="width:30%"></div></div>
+              <small>30% complete · 11 lessons left</small>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm">Continue</a>
+          </div>
+          <div class="progress-item">
+            <img src="images/digital_art_class.png" alt="Digital art class" class="prog-thumb" />
+            <div class="prog-info">
+              <strong>Digital Illustration</strong>
+              <div class="progress-bar-wrap"><div class="progress-bar" style="width:90%"></div></div>
+              <small>90% complete · 1 lesson left</small>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm">Continue</a>
+          </div>
+        </div>
+        <!-- Recently Viewed -->
+        <div class="recently-viewed">
+          <h3>Recently Viewed</h3>
+          <div class="rv-item"><img src="images/pottery_class.png" alt="Pottery" class="prog-thumb" /><span>Hand-Built Pottery Essentials</span></div>
+          <div class="rv-item"><img src="images/culinary_class.png" alt="Culinary" class="prog-thumb" /><span>Farm-to-Table Cooking</span></div>
+          <div class="rv-item"><img src="images/photography_class.png" alt="Photography" class="prog-thumb" /><span>Golden Hour Photography</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner" aria-labelledby="cta-heading">
+    <div class="container cta-inner">
+      <div>
+        <h2 id="cta-heading">Ready to Start Your Creative Journey?</h2>
+        <p>Join 12,000+ learners discovering their passions every day.</p>
+      </div>
+      <a href="#explore" class="btn btn-light btn-lg">Explore All Classes</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🎨</span>
+        <span class="logo-text">HobbyHub</span>
+        <p>Empowering lifelong learners, one hobby at a time.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col"><strong>Platform</strong><a href="#">About</a><a href="#">Classes</a><a href="#">Instructors</a><a href="#">Pricing</a></div>
+        <div class="footer-col"><strong>Learn</strong><a href="#">Painting</a><a href="#">Pottery</a><a href="#">Digital Art</a><a href="#">Culinary</a></div>
+        <div class="footer-col"><strong>Support</strong><a href="#">Help Center</a><a href="#">Contact</a><a href="#">Privacy</a><a href="#">Terms</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 HobbyHub. All rights reserved.</p></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
